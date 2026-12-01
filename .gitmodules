@@ -1,0 +1,3 @@
+[submodule "warga-report"]
+	path = warga-report
+	url = https://github.com/sronnaim/koda-b10-weekly5.git
